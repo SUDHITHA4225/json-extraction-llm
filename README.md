@@ -79,20 +79,11 @@ The objective is to improve the model's ability to generate **valid, consistent,
 ├── data/
 ├── eval/
 ├── prompts/
-├── screenshots/
 ├── training_config.md
 └── report.md
 ```
 
----
 
-## Technologies Used
-
-* Llama 3.2 (3B-Instruct)
-* LlamaFactory
-* LoRA (Low-Rank Adaptation)
-* Python
-* JSON / JSONL
 
 ---
 
